@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation</title>
+    <link href="1yearsharing_bootstrap.min.css" rel="stylesheet"><link>
+    <link href="style.css" rel="stylesheet"><link>
+    <style>
+        .carte{
+            display: none;
+            background-color: rgb(56, 235, 175);
+            border: 2px solid green;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-danger navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="logo.png"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuDemo">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuDemo">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="vehicules.html" active>Vehiculles</a></li>
+        <li class="nav-item"><a class="nav-link active" href="reservation.html">Reservation</a></li>
+        <li class="nav-item"><a class="nav-link" href="agence.html">Agence</a></li>
+        <li class="nav-item"><a class="nav-link" href="a-propos.html">A propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+ <div class="container mt-3">
+    <div class="bg-light p-4 rounded">
+        <h2 class="text-center">RESERVER UN VEHICULE</h2>
+        <form id="form" class="needs-validation mt-3" novalidate>
+            <div class="mb-3">
+<label class="d-block">Véhicule : </label>
+            <select class="form-select mb-2 col-md-10" required>
+            <option  value="">~~Sélectionnez un véhicule~~</option>
+            <option>DACIA LOGAN</option>
+            <option>Renault Clio 5</option>
+            <option>Peugeot 3008</option>
+            <option>HUNDAI TUCSON</option>
+            <option>ToYOTA HILUX 4x4</option>
+            <option>FIAT 500 CABRIOLET</option>
+        </select>
+        <div class="invalid-feedback mb-2">Choisir un véhicule</div>
+            </div>
+            
+
+<div class="mb-3">
+<label class="d-block">Agence : </label>
+ <select class="form-select mb-2 col-md-10"  required>
+    <option  value="">~~Sélectionnez une agence~~</option>
+    <option>Marrakech</option>
+    <option>Casablanca</option>
+    <option>Rabat</option>
+    <option>Agadir</option>
+ </select>
+  <div class="invalid-feedback mb-2">Choisir une agence</div>
+</div>
+
+ <label>Date de récupération :</label>
+ <input type="datetime-local" class="form-control mb-2" required>
+ <div class="invalid-feedback mb-2">Choisir la date</div>
+  <label>Date de retour :</label>
+ <input type="datetime-local" class="form-control mb-2" required>
+ <div class="invalid-feedback mb-2">Choisir la date</div>
+ <label>Age :</label>
+ <input type="number" class="form-control mb-2"
+ min="21" 
+ placeholder="Entrez votre age"required   >
+ <div class="invalid-feedback mb-2">Age minimum c'est 21ans</div>
+ <label>N° Permis :</label>
+ <input type="text" class="form-control mb-2"
+ minlength="6" placeholder="AB123456" required>
+  <div class="invalid-feedback mb-2">Permis minimum c'est 6 caractères</div>
+  <div class="form-check mb-3">
+    <input type="checkbox" class="form-check-input" required >
+    <label class="form-check-label">J'accepete les conditions</label>
+  </div>
+  <div class="text-center">
+    <button class="btn btn-danger p-2" type="submit">
+      Confirmer la réservation
+    </button>
+
+  </div>
+     
+        </form>
+    </div>
+ </div> 
+ <div class="carte" id="carte">
+    <h3 class="text-center">✅ Réservation reussie</h3> 
+    <p>Merci ! Votre réservation est anregistrée</p>
+ </div> 
+ <script>
+  let form = document.getElementById('form');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    if(form.checkValidity()){
+      document.getElementById('carte').style.display = 'block';
+      form.reset();
+      form.classList.remove('was-validated');
+    } else {
+      form.classList.add('was-validated');
+    }
+  });
+</script> 
+ 
+</body>
+</html>

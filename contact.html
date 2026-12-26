@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link href="1yearsharing_bootstrap.min.css" rel="stylesheet"><link>
+    <link href="style.css" rel="stylesheet"><link>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-danger navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="logo.png"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuDemo">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuDemo">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="vehicules.html" active>Vehicules</a></li>
+        <li class="nav-item"><a class="nav-link active" href="reservation.html">Reservation</a></li>
+        <li class="nav-item"><a class="nav-link" href="agence.html">Agence</a></li>
+        <li class="nav-item"><a class="nav-link" href="a-propos.html">A propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="alert alert-warning">
+        <b>Réponse garantie sous 2 heures ! </b>
+    </div>
+<div class="container mt-4">
+    <div class="row mt-4">
+        <div class="col-6">
+            <h3><strong>CONTACTEZ-NOUS</strong></h3>
+            <form>
+                <div class="mb-3">
+                    <label>Nom complet : </label>
+                    <input type="text" class="form-control" placeholder="Entrer votre nom complet"
+                    required>
+                </div>
+                <div class="mb-3">
+                    <label>E-mail : </label>
+                    <input type="email" class="form-control" placeholder="exemple@gmail.com"
+                    required>
+                </div>
+                <div class="mb-3">
+                    <label>Téléphone :</label>
+                    <input type="Tel" class="form-control" placeholder="0666666666"
+                    required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label d-block">Sujet :</label>
+                    <select class="form-select"required>
+                        <option value="">Choisir un Sujet</option>
+                        <option>Réservation</option>
+                        <option>Demande d'information</option>
+                        <option>Réclamation</option>
+                        <option>Autre</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label>Message :</label>
+                    <textarea class="form-control" rows="4"required>
+                    </textarea>
+                </div>
+                <div class="form-check mb-3">
+                    <input type="checkbox" class="form-check-input" required>
+                    <label>J'accepte que mes données soient utilisées</label>
+                </div>
+                <div>
+                    <button type="submit"class="btn  btn-danger">Envoyer le message</button>
+                </div>
+            </form>
+        </div>
+        <div class="col-6">
+            <div class="card p-3">
+                <img src="logo.png" class="img-fluid rounded mb-3">
+                <h6>Nos Coordonnées</h6>
+                <p>Bd Anfa,Casablanca</p>
+                <p><b>Téléphone :</b>+212 6 03 14 58 48</p>
+                <p><b>E-mail : </b>aouajmanal72@gmail.com</p>
+            </div>
+        </div>
+    </div>
+</div>
+    
+</body>
+</html>
